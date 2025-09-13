@@ -63,7 +63,7 @@
 
 1. **克隆專案**
 ```bash
-git clone https://github.com/YOUR_USERNAME/ssrf-management-tool.git
+git clone https://github.com/mlgzackfly/SSRF-Tool.git
 cd ssrf-management-tool
 ```
 
@@ -152,28 +152,6 @@ src/
     └── defaultPayloads.ts
 ```
 
-## 開發指南
-
-### 程式碼風格
-- 使用 ESLint 和 Prettier 確保程式碼品質
-- 遵循 TypeScript 最佳實踐
-- 使用約定式提交 (Conventional Commits)
-
-### 新增功能
-1. 在 `src/types/index.ts` 定義型別
-2. 在 `src/store/useStore.ts` 新增狀態管理
-3. 建立對應的元件和頁面
-4. 更新路由設定
-
-### 測試
-```bash
-# 執行程式碼檢查
-npm run lint
-
-# 建置專案
-npm run build
-```
-
 ## 部署
 
 ### GitHub Pages
@@ -208,8 +186,8 @@ npm run build
 
 如有問題或建議，請透過以下方式聯絡：
 
-- 建立 Issue: [GitHub Issues](https://github.com/YOUR_USERNAME/ssrf-management-tool/issues)
-- 電子郵件: your-email@example.com
+- 建立 Issue: [GitHub Issues](https://github.com/mlgzackfly/SSRF-Tool/issues)
+- 電子郵件: mlgzackfly@gmail.com
 
 ---
 
